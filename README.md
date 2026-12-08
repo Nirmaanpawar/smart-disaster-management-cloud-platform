@@ -110,11 +110,3 @@ When ready to host on public AWS:
 
 ---
 
-## 6. PPT Presentation Breakdown (Prince & Nirmaan)
-
-- **Slide 1 (Title):** Nirmaan introduces the team, project title, and the core concept of autonomous drone reconnaissance for disaster relief.
-- **Slide 2 (Problem Statement):** Prince explains why ground rescue data is fragmented, delayed, and uncoordinated without aerial reconnaissance.
-- **Slide 3 (Proposed Solution):** Nirmaan presents the end-to-end workflow: Drone Optical Scan ➔ AI Person Detection & Confidence ➔ Cloud API Ingestion ➔ S3/DynamoDB Persistence ➔ Rescue Dashboard ➔ Emergency SNS Broadcast.
-- **Slide 4 (AWS Cloud Services):** Prince details the specific AWS services used (API Gateway, Lambda, DynamoDB, S3, Rekognition, SNS).
-- **Slide 5 (Working Demonstration):** Both demonstrate the live drone camera acquisition, simulated or webcam optical feed, coordinate transmission, and rescue dashboard sync.
-- **Slide 6 (Security & Scalability):** Nirmaan & Prince conclude with AWS IAM governance, DynamoDB horizontal auto-scaling, and future YOLO/Jetson hardware integration.
