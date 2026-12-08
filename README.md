@@ -1,9 +1,6 @@
 # Smart Disaster Management & Aerial Drone Reconnaissance Cloud Platform
 **Cloud Computing Project-Based Learning (PBL)**
 
-### Team Members
-- **Prince Gupta** (Roll No: 1032232904)
-- **Nirmaan Pawar** (Roll No: 1032232352)
 
 ---
 
